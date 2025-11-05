@@ -1,0 +1,10 @@
+<h1>My Learning Journey</h1>
+{% for entry in entries %}
+    <h2>{{ entry.title }}</h2>
+    <p><strong>Date:</strong> {{ entry.date }}</p>
+    <p>{{ entry.description }}</p>
+    <hr>
+{% empty %}
+    <p>No entries yet.</p>
+{% endfor %}
+<a href="{% url 'about_me' %}">About Me</a>
